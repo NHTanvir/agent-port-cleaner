@@ -1,0 +1,2 @@
+[{"ProcessId":4121,"ParentProcessId":4000,"CommandLine":"\"C:\\Program Files\\nodejs\\node.exe\" vite","Name":"node.exe","CreationDate":"/Date(1796000000000)/"},
+ {"ProcessId":4000,"ParentProcessId":1,"CommandLine":null,"Name":"claude.exe","CreationDate":"20261214100000.000000+000"}]
