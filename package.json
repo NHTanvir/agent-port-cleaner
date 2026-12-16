@@ -1,0 +1,42 @@
+{
+  "name": "agent-port-cleaner",
+  "version": "0.1.0",
+  "description": "Find and free ports left busy by AI coding agents, safely, on Linux, macOS and Windows.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "agent-port-cleaner": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "kill-port",
+    "eaddrinuse",
+    "port-killer",
+    "dev-server",
+    "ai-agents",
+    "claude-code",
+    "codex-cli",
+    "gemini-cli"
+  ]
+}
